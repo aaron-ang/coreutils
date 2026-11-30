@@ -960,7 +960,6 @@ fn du_regular(
                             }
 
                             if this_stat.metadata.is_dir() {
-
                                 let this_stat = du_regular(
                                     this_stat,
                                     options,
